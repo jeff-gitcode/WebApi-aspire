@@ -3,7 +3,7 @@
 A .NET 9.0 Web API project demonstrating observability with OpenTelemetry instrumentation and the Aspire Dashboard for telemetry visualization.
 
 ## Demo
-[aspire demo](./doc/aspire-demo.mp4)
+<video src="./doc/aspire-demo.mp4"></video>
 
 ## 🚀 Features
 
